@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth !important;
+    scroll-padding-top: 2rem;
+  }
+
+  * {
+    scroll-behavior: smooth;
+  }
+
+
+  body {
+    @apply bg-dark-900 text-white font-sans antialiased min-h-screen;
+  }
+}
+
+@layer components {
+
+  /* Botão primário com efeito neon */
+  .btn-primary {
+    @apply px-8 py-4 bg-gradient-to-r from-neon-purple to-neon-violet text-white font-semibold rounded-lg transition-all duration-300 ease-in-out active:scale-95;
+  }
+
+  .btn-primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.6);
+  }
+
+  /* Botão outline com efeito hover */
+  .btn-outline {
+    @apply px-8 py-4 border-2 border-neon-purple text-neon-purple font-semibold rounded-lg transition-all duration-300 ease-in-out active:scale-95;
+  }
+
+  .btn-outline:hover {
+    @apply bg-neon-purple text-white;
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+  }
+}
